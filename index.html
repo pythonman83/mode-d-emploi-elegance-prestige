@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guide d'utilisation — Élégance Prestige Draguignan">
+  <meta name="keywords" content="guide d'utilisation, élégance prestige, boutique en ligne, mode de luxe, Draguignan, navigation, catalogue, compte utilisateur, panier, fidélité, newsletter, espace administrateur, FAQ">
+  <meta name="author" content="Jean-Claude Lugo, Développeur Front-end">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0A0A0B">
+  
+
+  <!-- Bootstrap 5.3.0 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+
+  <!-- Favicon principal -->
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+
+  <!-- Version haute résolution -->
+  <link rel="icon" type="image/png" sizes="192x192" href="./images/favicon-192x192.png">
+
+  <!-- Option WebP moderne -->
+  <link rel="icon" type="image/webp" href="./images/favicon.webp">
+
+  <!-- Compatibilité Apple -->
+  <link rel="apple-touch-icon" sizes="180x180" href="./images/apple-touch-icon.png">
+
+  <title>Guide d'utilisation — Élégance Prestige</title>
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <style>
+    
+  </style>
+</head>
+
+<body>
+
+<!-- Barre de progression de lecture -->
+<div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
+
+<!-- ===== EN-TÊTE ===== -->
+<header class="guide-header" id="guideHeader">
+  <nav class="navbar navbar-expand-lg py-2">
+    <div class="container">
+      <a href="#top" class="navbar-brand d-flex flex-column text-decoration-none">
+        <span class="navbar-brand-text">ÉLÉGANCE<span> PRESTIGE</span></span>
+        <span class="badge-guide">Guide d'utilisation</span>
+      </a>
+
+      <!-- Toggle thème -->
+      <button id="themeToggle" class="theme-toggle" aria-label="Basculer mode clair/sombre" title="Mode clair / sombre">
+        <i class="bi bi-sun-fill theme-icon-light"></i>
+        <i class="bi bi-moon-stars-fill theme-icon-dark"></i>
+      </button>
+
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#guideNav" aria-controls="guideNav" aria-expanded="false" aria-label="Menu">
+        <i class="bi bi-list text-light fs-4"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="guideNav">
+        <ul class="navbar-nav ms-auto guide-nav gap-1">
+          <li class="nav-item"><a class="nav-link" href="#introduction">Introduction</a></li>
+          <li class="nav-item"><a class="nav-link" href="#navigation">Navigation</a></li>
+          <li class="nav-item"><a class="nav-link" href="#catalogue">Catalogue</a></li>
+          <li class="nav-item"><a class="nav-link" href="#compte">Compte</a></li>
+          <li class="nav-item"><a class="nav-link" href="#panier">Panier</a></li>
+          <li class="nav-item"><a class="nav-link" href="#fidelite">Fidélité</a></li>
+          <li class="nav-item"><a class="nav-link" href="#admin">Admin</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+        </ul>
+        <!-- Horloge temps réel -->
+        <div class="nav-clock" id="navClock" aria-live="polite" aria-label="Date et heure"></div>
+        <!-- Logo badge à droite -->
+        <div class="nav-badge-wrapper">
+          <img src="images/favicon-.webp" alt="Logo Élégance Prestige" class="nav-badge-img" width="46" height="46" loading="eager">
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="guide-hero" id="top" role="banner">
+  <div class="container hero-flex">
+    <div class="hero-text">
+      <h1 class="fade-up">Guide d'utilisation<br><span> de l'application Élégance Prestige</span></h1>
+      <p class="lead fade-up" style="font-size: 1.6rem;">Tout ce que vous devez savoir pour naviguer, acheter et gérer votre boutique de mode de luxe en ligne.</p>
+    </div>
+    <div class="hero-badge fade-up">
+      <img src="favicon-.webp" alt="Logo Élégance Prestige" width="400" height="400" loading="eager">
+    </div>
+  </div>
+</section>
+<!-- ===== HERO ===== -->
+
+
+
+<!-- ===== CONTENU PRINCIPAL ===== -->
+<div class="container" role="main">
+  <div class="row">
+
+    <!-- Sidebar TOC (desktop) -->
+    <aside class="col-lg-3 d-none d-lg-block">
+      <nav class="toc" aria-label="Sommaire">
+        <div class="toc-title">Sommaire</div>
+        <a href="#introduction">Introduction</a>
+        <a href="#navigation">Navigation générale</a>
+        <a href="#catalogue">Explorer le catalogue</a>
+        <a href="#compte">Créer un compte &amp; se connecter</a>
+        <a href="#panier">Panier &amp; commande</a>
+        <a href="#fidelite">Programme de fidélité</a>
+        <a href="#newsletter-section">Newsletter</a>
+        <a href="#admin">Espace administrateur</a>
+        <a href="#faq">Questions fréquentes</a>
+      </nav>
+    </aside>
+
+    <!-- Contenu -->
+    <main class="col-lg-9">
+
+      <!-- 1. INTRODUCTION -->
+      <section class="guide-section fade-up" id="introduction">
+        <div class="section-number">01</div>
+        <h2 class="section-title">Introduction</h2>
+        <p class="section-subtitle">Qu'est-ce qu'Élégance Prestige ?</p>
+        <p><strong>Élégance Prestige</strong> est une boutique en ligne de mode de luxe basée à Draguignan (Var). <br> L'application propose un catalogue de vêtements et accessoires haut de gamme répartis en quatre catégories : <kbd>Homme</kbd>, <kbd>Femme</kbd>, <kbd>Enfant</kbd> et <kbd>Accessoires</kbd>.</p>
+        <p>L'interface permet de parcourir les collections, filtrer par catégorie ou par prix, gérer un panier d'achat, s'inscrire au programme de fidélité et — <strong>pour les administrateurs</strong> — gérer les articles et les membres depuis un tableau de bord intégré.</p>
+        <div class="tip-box">
+          <strong><i class="bi bi-lightbulb me-1"></i> Bon à savoir :</strong> <br> L'application fonctionne entièrement côté client (localStorage / IndexedDB). <br> Aucune donnée n'est envoyée à un serveur externe.
+        </div>
+      </section>
+      <!-- 1. INTRODUCTION -->
+
+
+      <!-- 2. NAVIGATION -->
+      <section class="guide-section fade-up" id="navigation">
+        <div class="section-number">02</div>
+        <h2 class="section-title">Navigation générale</h2>
+        <p class="section-subtitle">Les éléments de la barre de navigation</p>
+
+        <div class="step-card d-flex align-items-start gap-3">
+          <div class="step-icon"><i class="bi bi-house"></i></div>
+          <div>
+            <h3>Logo &amp; Accueil</h3>
+            <p>Cliquez sur le logo <strong>ÉLÉGANCE PRESTIGE</strong> en haut à gauche pour revenir à la section d'accueil à tout moment.</p>
+          </div>
+        </div>
+        <div class="step-card d-flex align-items-start gap-3">
+          <div class="step-icon"><i class="bi bi-list-ul"></i></div>
+          <div>
+            <h3>Liens de navigation</h3>
+            <p>Les liens <kbd>Accueil</kbd>, <kbd>Collections</kbd>, <kbd>Pièces phares</kbd>, <kbd>Fidélité</kbd> et <kbd>Newsletter</kbd> <br>défilent vers la section correspondante.</p>
+          </div>
+        </div>
+        <div class="step-card d-flex align-items-start gap-3">
+          <div class="step-icon"><i class="bi bi-currency-euro"></i></div>
+          <div>
+            <h3>Sélecteur de devise</h3>
+            <p>Basculez entre <kbd>€</kbd>, <kbd>$</kbd> et <kbd>CHF</kbd> pour afficher les prix dans votre devise préférée.</p>
+          </div>
+        </div>
+        <div class="step-card d-flex align-items-start gap-3">
+          <div class="step-icon"><i class="bi bi-clock"></i></div>
+          <div>
+            <h3>Horloge en temps réel</h3>
+            <p>L'heure s'affiche en direct à droite de la barre de navigation.</p>
+          </div>
+        </div>
+        <div class="step-card d-flex align-items-start gap-3">
+          <div class="step-icon"><i class="bi bi-phone"></i></div>
+          <div>
+            <h3>Mode mobile</h3>
+            <p>Sur petit écran, le menu se replie dans un bouton <i class="bi bi-list"></i>. <br> Appuyez dessus pour dérouler la navigation.</p>
+          </div>
+        </div>
+      </section>
+      <!-- 2. NAVIGATION -->
+
+
+
+      <!-- 3. CATALOGUE -->
+      <section class="guide-section fade-up" id="catalogue">
+        <div class="section-number">03</div>
+        <h2 class="section-title">Explorer le catalogue</h2>
+        <p class="section-subtitle">Recherche, filtres et fiches produit</p>
+
+        <div class="step-card d-flex align-items-start gap-3">
+          <div class="step-icon"><i class="bi bi-search"></i></div>
+          <div>
+            <h3>Barre de recherche</h3>
+            <p>Tapez un mot-clé (ex: « cachemire », « robe ») dans le champ de recherche. <br> Les résultats se filtrent en temps réel.</p>
+          </div>
+        </div>
+        <div class="step-card d-flex align-items-start gap-3">
+          <div class="step-icon"><i class="bi bi-funnel"></i></div>
+          <div>
+            <h3>Filtrer par catégorie</h3>
+            <p>Cliquez sur les boutons <kbd>Tous</kbd>, <kbd>Homme</kbd>, <kbd>Femme</kbd>, <kbd>Enfant</kbd> ou <kbd>Accessoires</kbd> <br> pour afficher uniquement les articles de la catégorie choisie.</p>
+          </div>
+        </div>
+        <div class="step-card d-flex align-items-start gap-3">
+          <div class="step-icon"><i class="bi bi-sliders"></i></div>
+          <div>
+            <h3>Filtrer par prix</h3>
+            <p>Utilisez le curseur de prix pour définir le montant maximum. <br> Le filtre fonctionne par tranches de <kbd>200 €</kbd>.</p>
+          </div>
+        </div>
+        <div class="step-card d-flex align-items-start gap-3">
+          <div class="step-icon"><i class="bi bi-sort-down"></i></div>
+          <div>
+            <h3>Trier les articles</h3>
+            <p>Le menu déroulant de tri permet d'ordonner les produits par prix croissant, prix décroissant, <br> nom ou nouveautés.</p>
+          </div>
+        </div>
+        <div class="step-card d-flex align-items-start gap-3">
+          <div class="step-icon"><i class="bi bi-eye"></i></div>
+          <div>
+            <h3>Fiche produit</h3>
+            <p>Cliquez sur un article pour ouvrir sa fiche détaillée dans une modale : <br> image, description, matière, prix et boutons <kbd>Ajouter au panier</kbd> / <kbd>Favoris</kbd>.</p>
+          </div>
+        </div>
+        <div class="step-card d-flex align-items-start gap-3">
+          <div class="step-icon"><i class="bi bi-heart"></i></div>
+          <div>
+            <h3>Liste de souhaits</h3>
+            <p>Cliquez sur l'icône <i class="bi bi-heart"></i> d'un article pour l'ajouter à vos favoris. <br> Retrouvez-les via l'icône cœur dans la barre de navigation.</p>
+          </div>
+        </div>
+      </section>
+      <!-- 3. CATALOGUE -->
+
+
+
+      <!-- 4. COMPTE -->
+      <section class="guide-section fade-up" id="compte">
+        <div class="section-number">04</div>
+        <h2 class="section-title">Créer un compte &amp; se connecter</h2>
+        <p class="section-subtitle">Gérer votre espace personnel</p>
+
+        <div class="step-card d-flex align-items-start gap-3">
+          <div class="step-icon"><i class="bi bi-person-plus"></i></div>
+          <div>
+            <h3>Inscription</h3>
+            <p>Cliquez sur <kbd>Connexion</kbd> en haut à droite, puis sur le lien « Créer un compte ». <br> Remplissez le formulaire avec votre nom, e-mail et mot de passe.</p>
+          </div>
+        </div>
+        <div class="step-card d-flex align-items-start gap-3">
+          <div class="step-icon"><i class="bi bi-box-arrow-in-right"></i></div>
+          <div>
+            <h3>Connexion</h3>
+            <p>Saisissez votre adresse mail et mot de passe dans la modale de connexion. <br> Une fois connecté, votre nom et avatar apparaissent dans la barre de navigation.</p>
+          </div>
+        </div>
+        <div class="step-card d-flex align-items-start gap-3">
+          <div class="step-icon"><i class="bi bi-person-circle"></i></div>
+          <div>
+            <h3>Menu utilisateur</h3>
+            <p>Cliquez sur votre nom pour ouvrir le menu déroulant : <br> accédez au Club Élégance (fidélité) ou déconnectez-vous.</p>
+          </div>
+        </div>
+      </section>
+      <!-- 4. COMPTE -->
+
+
+
+      <!-- 5. PANIER -->
+      <section class="guide-section fade-up" id="panier">
+        <div class="section-number">05</div>
+        <h2 class="section-title">Panier &amp; commande</h2>
+        <p class="section-subtitle">De l'ajout au paiement</p>
+
+        <div class="step-card d-flex align-items-start gap-3">
+          <div class="step-icon"><i class="bi bi-bag-plus"></i></div>
+          <div>
+            <h3>Ajouter au panier</h3>
+            <p>Depuis la fiche produit, cliquez sur <kbd>Ajouter au panier</kbd>. <br> Le compteur du panier (icône <i class="bi bi-bag"></i>) se met à jour instantanément.</p>
+          </div>
+        </div>
+        <div class="step-card d-flex align-items-start gap-3">
+          <div class="step-icon"><i class="bi bi-bag"></i></div>
+          <div>
+            <h3>Consulter le panier</h3>
+            <p>Cliquez sur l'icône <i class="bi bi-bag"></i> pour ouvrir le panneau latéral du panier. <br> Vous y voyez la liste de vos articles, les quantités et le total.</p>
+          </div>
+        </div>
+        <div class="step-card d-flex align-items-start gap-3">
+          <div class="step-icon"><i class="bi bi-plus-slash-minus"></i></div>
+          <div>
+            <h3>Modifier les quantités</h3>
+            <p>Utilisez les boutons <kbd>+</kbd> et <kbd>−</kbd> pour ajuster la quantité de chaque article, ou supprimez-le avec l'icône corbeille.</p>
+          </div>
+        </div>
+        <div class="step-card d-flex align-items-start gap-3">
+          <div class="step-icon"><i class="bi bi-credit-card"></i></div>
+          <div>
+            <h3>Paiement</h3>
+            <p>Cliquez sur <kbd>Commander</kbd> pour accéder à la modale de paiement. <br> Renseignez vos informations de livraison et de carte bancaire, puis validez.</p>
+          </div>
+        </div>
+        <div class="step-card d-flex align-items-start gap-3">
+          <div class="step-icon"><i class="bi bi-check-circle"></i></div>
+          <div>
+            <h3>Confirmation</h3>
+            <p>Un récapitulatif de commande s'affiche avec un numéro de confirmation. <br> Le panier est automatiquement vidé.</p>
+          </div>
+        </div>
+      </section>
+      <!-- 5. PANIER -->
+
+
+
+      <!-- 6. FIDÉLITÉ -->
+      <section class="guide-section fade-up" id="fidelite">
+        <div class="section-number">06</div>
+        <h2 class="section-title">Programme de fidélité</h2>
+        <p class="section-subtitle">Le Club Élégance et ses avantages</p>
+
+        <div class="step-card d-flex align-items-start gap-3">
+          <div class="step-icon"><i class="bi bi-award"></i></div>
+          <div>
+            <h3>Comment ça marche ?</h3>
+            <p>Chaque achat vous rapporte des points. <br> Accumulez-les pour monter de niveau et débloquer des avantages exclusifs : <br> livraison offerte, réductions, accès prioritaire aux nouvelles collections.</p>
+          </div>
+        </div>
+        <div class="step-card d-flex align-items-start gap-3">
+          <div class="step-icon"><i class="bi bi-graph-up-arrow"></i></div>
+          <div>
+            <h3>Niveaux</h3>
+            <p>Le programme comporte plusieurs paliers. <br> Votre progression est visible dans la section <kbd>Fidélité</kbd> de la page principale.</p>
+          </div>
+        </div>
+        <div class="tip-box">
+          <strong><i class="bi bi-lightbulb me-1"></i> Astuce :</strong> <br> Connectez-vous avant d'acheter pour que vos points soient automatiquement crédités sur votre compte.
+        </div>
+      </section>
+      <!-- 6. FIDÉLITÉ -->
+
+
+
+      <!-- 7. NEWSLETTER -->
+      <section class="guide-section fade-up" id="newsletter-section">
+        <div class="section-number">07</div>
+        <h2 class="section-title">Newsletter</h2>
+        <p class="section-subtitle">Restez informé des nouveautés</p>
+
+        <div class="step-card d-flex align-items-start gap-3">
+          <div class="step-icon"><i class="bi bi-envelope-paper"></i></div>
+          <div>
+            <h3>S'inscrire</h3>
+            <p>Rendez-vous dans la section <kbd>Newsletter</kbd> en bas de page. <br> Saisissez votre adresse mail et cliquez sur <kbd>S'abonner</kbd>. <br> Un message de confirmation apparaît.</p>
+          </div>
+        </div>
+        <div class="step-card d-flex align-items-start gap-3">
+          <div class="step-icon"><i class="bi bi-x-circle"></i></div>
+          <div>
+            <h3>Se désinscrire</h3>
+            <p>Si vous êtes déjà abonné, un bouton de désinscription est disponible au même endroit.</p>
+          </div>
+        </div>
+      </section>
+      <!-- 7. NEWSLETTER -->
+
+
+
+      <!-- 8. ADMIN -->
+      <section class="guide-section fade-up" id="admin">
+        <div class="section-number">08</div>
+        <h2 class="section-title">Espace administrateur</h2>
+        <p class="section-subtitle">Gestion des articles et des membres</p>
+
+        <div class="step-card d-flex align-items-start gap-3">
+          <div class="step-icon"><i class="bi bi-shield-lock"></i></div>
+          <div>
+            <h3>Connexion admin</h3>
+            <p>Cliquez sur le badge <kbd>A</kbd> en haut à droite de la barre de navigation. <br> Saisissez les identifiants administrateur pour accéder au tableau de bord.</p>
+          </div>
+        </div>
+        <div class="step-card d-flex align-items-start gap-3">
+          <div class="step-icon"><i class="bi bi-box-seam"></i></div>
+          <div>
+            <h3>Gestion des articles</h3>
+            <p>Depuis le tableau de bord, consultez la liste de tous les articles. <br> Vous pouvez <kbd>ajouter</kbd>, <kbd>modifier</kbd> ou <kbd>supprimer</kbd> un produit via les modales dédiées.</p>
+            <p>Vous pouvez aussi <kbd>masquer</kbd> un produit.</p>
+          </div>
+        </div>
+        <div class="step-card d-flex align-items-start gap-3">
+          <div class="step-icon"><i class="bi bi-people"></i></div>
+          <div>
+            <h3>Gestion des membres</h3>
+            <p>L'onglet Membres affiche la liste des utilisateurs inscrits. <br> L'administrateur peut <kbd>modifier</kbd> les informations d'un membre ou <kbd>supprimer</kbd> son compte.</p>
+            <p>L'administrateur peut aussi <kbd>bannir</kbd> un membre. Désactiver son compte.</p>
+          </div>
+        </div>
+        <div class="step-card d-flex align-items-start gap-3">
+          <div class="step-icon"><i class="bi bi-bar-chart-line"></i></div>
+          <div>
+            <h3>Statistiques</h3>
+            <p>Le tableau de bord affiche des indicateurs clés : <br> nombre d'articles, nombre de membres, et état du stock.</p>
+          </div>
+        </div>
+        <div class="tip-box">
+          <strong><i class="bi bi-lock me-1"></i> Sécurité :</strong> <br> Seuls les utilisateurs disposant des identifiants administrateur peuvent accéder à cet espace. <br> Pensez à changer le mot de passe par défaut régulièrement.
+        </div>
+      </section>
+      <!-- 8. ADMIN -->
+
+
+
+      <!-- 9. FAQ -->
+      <section class="guide-section fade-up" id="faq">
+        <div class="section-number">09</div>
+        <h2 class="section-title">Questions fréquentes</h2>
+        <p class="section-subtitle">Réponses aux interrogations les plus courantes</p>
+
+        <div class="accordion" id="faqAccordion">
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="false" aria-controls="faq1">
+                Mes données sont-elles sauvegardées ?
+              </button>
+            </h3>
+            <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Oui, toutes vos données (panier, favoris, compte, points de fidélité) <br> sont stockées localement dans votre navigateur via <strong>localStorage</strong> et <strong>IndexedDB</strong>. <br> Elles persistent entre les sessions tant que vous ne videz pas les données du navigateur.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                Puis-je utiliser l'application sur mobile ?
+              </button>
+            </h3>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Absolument. <br> L'interface est entièrement responsive et s'adapte à toutes les tailles d'écran : <br> smartphone, tablette et ordinateur.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                Comment réinitialiser mon mot de passe ?
+              </button>
+            </h3>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Les comptes étant gérés en local, il n'existe pas de système de récupération par adresse mail. <br> En cas d'oubli, l'administrateur peut modifier les informations de votre compte depuis le tableau de bord.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                Comment changer la devise ?
+              </button>
+            </h3>
+            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Utilisez les boutons <kbd>€</kbd>, <kbd>$</kbd> ou <kbd>CHF</kbd> situés dans la barre de navigation (visibles sur écran large). <br> Tous les prix du catalogue se mettent à jour instantanément.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+                Comment filtrer les articles par tranche de prix ?
+              </button>
+            </h3>
+            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Dans la section « Recherche et filtres », déplacez le curseur du slider de prix. <br> Il avance par paliers de <strong>200 €</strong>, vous permettant d'affiner progressivement votre budget maximum.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6" aria-expanded="false" aria-controls="faq6">
+                Quelles sont les catégories de produits ?
+              </button>
+            </h3>
+            <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Le catalogue est organisé en quatre catégories : <br> <strong>Homme</strong> (blazers, costumes, chemises, polos), <br> <strong>Femme</strong> (robes, manteaux, pulls, jupes), <br> <strong>Enfant</strong> (ensembles cérémonie, robes cocktail, doudounes) <br> et <strong>Accessoires</strong> (sacs, ceintures, écharpes, cartes cadeau).
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 9. FAQ -->
+
+    </main>
+  </div>
+</div>
+<!-- ===== CONTENU PRINCIPAL ===== -->
+
+
+
+<!-- ===== FOOTER ===== -->
+<footer class="guide-footer" role="contentinfo">
+  <div class="container">
+    <p>Guide d'utilisation — <span>Élégance Prestige</span> Draguignan &copy; <script>document.write(new Date().getFullYear())</script></p>
+    <p>Conçu par Jean-Claude Lugo · MODE 83</p>
+  </div>
+</footer>
+<!-- ===== FOOTER ===== -->
+
+
+<!-- ===== BOUTON RETOUR EN HAUT ===== -->
+<button id="btnTop" class="btn-top" aria-label="Retour en haut de page" title="Retour en haut">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<!-- Bootstrap JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+
+<script src="js/script.js" defer></script>
+
+<script>
+  /* ══════ MODE CLAIR / SOMBRE ══════ */
+  (() => {
+    const toggle = document.getElementById('themeToggle');
+    const html = document.documentElement;
+    const STORAGE_KEY = 'ep-guide-theme';
+
+    // Charger le thème sauvegardé ou préférence système
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if (saved) {
+      html.setAttribute('data-theme', saved);
+    } else if (window.matchMedia('(prefers-color-scheme: light)').matches) {
+      html.setAttribute('data-theme', 'light');
+    }
+
+    // Mettre à jour le meta theme-color
+    function updateMetaColor() {
+      const meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.content = html.getAttribute('data-theme') === 'light' ? '#F5F3EF' : '#0A0A0B';
+    }
+    updateMetaColor();
+
+    toggle.addEventListener('click', () => {
+      const current = html.getAttribute('data-theme');
+      const next = current === 'light' ? 'dark' : 'light';
+      html.setAttribute('data-theme', next);
+      localStorage.setItem(STORAGE_KEY, next);
+      updateMetaColor();
+    });
+  })();
+    
+  </script>
+
+</body>
+</html>
